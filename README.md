@@ -10,7 +10,7 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Grootbeeld oefenen met een driedimensionale veldcamera, fijne draaiwielen en een loep
 - Studiofotografie: een 3D-studio met modellen, lampen en een lichtmeter. Van automatische flitsen tot opdrachten met restlicht, en een vrije studio met vier camera's. Na elke foto lees je per onderdeel wat beter kan, ook door de ogen van Karsh, Leibovitz, Dijkstra of Arbus
 - Special effects: stroboscoop, eerste en laatste gordijn, meervoudige belichting, schilderen met licht, zoomen, HSS, high key, low key, halo, twee kleuren en silhouet, met de menupaden van Canon, Nikon, Fujifilm, OM SYSTEM en Sony
-- Historische camera's: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
+- Zelf bedienen: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Donkere kamer: platen en film ontwikkelen, afdrukken met de vergroter
 - Handleiding grootbeeld met een technische camera waarvan voor- en achterwand bewegen
 
