@@ -14,3 +14,7 @@ Open de app: https://bibliotheekvangeschiedenis.github.io/leer-fotograferen/
 De app is één bestand (`index.html`) en werkt zonder installatie. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
 
 De foto's in de app zijn nagebootst, in de stijl van de fotografen. Hun echte werk staat achter de links in elk hoofdstuk.
+
+## Echte foto's
+
+De echte foto's bij *Digitale techniek* en *Digitaal door de tijd* worden rechtstreeks van Wikimedia Commons geladen. Bij elke foto staan maker, licentie en een link. De foto op de voorpagina is van Roger Fenton (1855), later ingekleurd.
