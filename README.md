@@ -6,16 +6,21 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Meesters in genre: portret, landschap, straat, natuur, macro en documentaire, met veertien hoofdstukken en per genre een overzicht
 - Digitale techniek: per genre een top 5, met echte foto's om te bewerken
 - Digitaal door de tijd: 45 camera's van 1965 tot nu, ook met je eigen foto's
+- Studiofotografie: een 3D-studio met modellen, lampen en een lichtmeter. Van automatische flitsen tot opdrachten met restlicht, en een vrije studio met vier camera's
 - Analoge techniek: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Donkere kamer: platen en film ontwikkelen, afdrukken met de vergroter
 - Handleiding grootbeeld met een technische camera waarvan voor- en achterwand bewegen
 
 Open de app: https://bibliotheekvangeschiedenis.github.io/leer-fotograferen/
 
-De app is één bestand (`index.html`) en werkt zonder installatie. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
+De app is één bestand (`index.html`) en werkt zonder installatie. Alleen de modellen van de studio staan apart, in `modellen/`. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
 
 De foto's in de app zijn nagebootst, in de stijl van de fotografen. Hun echte werk staat achter de links in elk hoofdstuk.
 
 ## Echte foto's
 
 De echte foto's bij *Digitale techniek* en *Digitaal door de tijd* worden rechtstreeks van Wikimedia Commons geladen. Bij elke foto staan maker, licentie en een link. De foto op de voorpagina is van Roger Fenton (1855), later ingekleurd.
+
+## Modellen in de studio
+
+De zes modellen zijn bewerkte figuren uit de [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT-licentie (zie `modellen/LICENSE.txt`). Het zijn geen echte mensen.
