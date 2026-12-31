@@ -5,7 +5,7 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Meesters in techniek: elf fotografen, van Dorothea Lange tot Rineke Dijkstra, elk met één techniek
 - Meesters in genre: portret, landschap, straat, natuur, macro en documentaire, met veertien hoofdstukken en per genre een overzicht
 - Digitale techniek: per genre een top 5, met echte foto's om te bewerken
-- Digitaal door de tijd: 45 camera's van 1965 tot nu, ook met je eigen foto's
+- Digitaal door de tijd: 45 camera's van 1965 tot nu, ook met je eigen foto's, met aan het eind *Retro in 2027*: vijf digitale en vijf analoge compactcamera's die weer hip zijn
 - Studiofotografie: een 3D-studio met modellen, lampen en een lichtmeter. Van automatische flitsen tot opdrachten met restlicht, en een vrije studio met vier camera's
 - Analoge techniek: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Donkere kamer: platen en film ontwikkelen, afdrukken met de vergroter
