@@ -7,6 +7,7 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Digitale techniek: per genre een top 5, met echte foto's om te bewerken
 - Digitaal door de tijd: 45 camera's van 1965 tot nu, ook met je eigen foto's, met aan het eind *Retro in 2027*: vijf digitale en vijf analoge compactcamera's die weer hip zijn
 - Studiofotografie: een 3D-studio met modellen, lampen en een lichtmeter. Van automatische flitsen tot opdrachten met restlicht, en een vrije studio met vier camera's
+- Special effects: stroboscoop, eerste en laatste gordijn, meervoudige belichting, schilderen met licht, zoomen, HSS, high key, low key, halo, twee kleuren en silhouet, met de menupaden van Canon, Nikon, Fujifilm, OM SYSTEM en Sony
 - Analoge techniek: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Donkere kamer: platen en film ontwikkelen, afdrukken met de vergroter
 - Handleiding grootbeeld met een technische camera waarvan voor- en achterwand bewegen
