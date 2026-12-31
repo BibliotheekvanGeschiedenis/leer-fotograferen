@@ -4,8 +4,10 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 
 - Meesters in techniek: elf fotografen, van Dorothea Lange tot Rineke Dijkstra, elk met één techniek
 - Meesters in genre: portret, landschap, straat, natuur, macro en documentaire, met veertien hoofdstukken en per genre een overzicht
-- Analoog door de tijd: van 1900 tot en met 2000 per tien jaar een top 5, daarna de laatste filmcamera's van de 21ste eeuw en negen populaire retrocamera's op film
-- Digitaal door de tijd: 45 camera's van 1965 tot nu, ook met je eigen foto's, met aan het eind vijf digitale retrocamera's
+- Analoog door de tijd: van 1900 tot en met 2000 per tien jaar vijf kleinbeeldcamera's (of een ander formaat) en drie voor middenformaat, daarna de laatste filmcamera's van de 21ste eeuw en tien analoge retrocamera's
+- Digitaal door de tijd: ruim zestig camera's van 1965 tot nu, middenformaat apart vanaf 1991, ook met je eigen foto's, met aan het eind vijf digitale retrocamera's
+- Bij elke camera een foto van het toestel (als er een vrije foto is), kooptips en een richtprijs tweedehands begin 2027 (eigen schatting)
+- Grootbeeld oefenen met een driedimensionale veldcamera, fijne draaiwielen en een loep
 - Studiofotografie: een 3D-studio met modellen, lampen en een lichtmeter. Van automatische flitsen tot opdrachten met restlicht, en een vrije studio met vier camera's. Na elke foto lees je per onderdeel wat beter kan, ook door de ogen van Karsh, Leibovitz, Dijkstra of Arbus
 - Special effects: stroboscoop, eerste en laatste gordijn, meervoudige belichting, schilderen met licht, zoomen, HSS, high key, low key, halo, twee kleuren en silhouet, met de menupaden van Canon, Nikon, Fujifilm, OM SYSTEM en Sony
 - Historische camera's: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
