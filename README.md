@@ -1,4 +1,4 @@
-# Kijken als een fotograaf
+# Leren fotograferen
 
 Leerapp over fotografie met een nagebootste camera die echt reageert op diafragma, sluitertijd, ISO, lens, flits en filters.
 

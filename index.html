@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl"><head><meta charset="utf-8"><title>Kijken als een fotograaf</title>
+<html lang="nl"><head><meta charset="utf-8"><title>Leren fotograferen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{--ink:#1f3650;--stil:#4b6076;--lijn:#b4c6d4;--rood:#a8321f;--groen:#1d6246;--bg:#dde8f0;--vlak:#eff5f9;--diep:#24405e;--accent:#a05e49;--accent2:#854836}
@@ -134,8 +134,8 @@ dl{margin:0 0 26px;display:grid;grid-template-columns:88px 1fr;gap:8px 12px;font
 .zpan{margin-top:14px}@media(max-width:599px){.glasrij.spot .loepv{display:none}}
 .mpas{padding:14px 16px;background:var(--vlak);border-left:4px solid var(--groen);margin:14px 0 10px}.mpas.nee{border-color:var(--rood)}.mpas p{margin:6px 0 0;font-size:16px}
 </style></head><body>
-<header id="kopb"><a href="#start">Kijken als een fotograaf</a><button id="mk" aria-expanded="false" aria-controls="nav">Menu</button></header><div id="sch" hidden></div><nav id="nav" aria-label="Hoofdmenu" inert></nav>
-<div id="rij"><nav id="sub" aria-label="Menu van deze afdeling"></nav><main id="main"><section class="kop"><h1>Kijken als een fotograaf</h1><p>De camera wordt klaargezet.</p></section></main></div>
+<header id="kopb"><a href="#start">Leren fotograferen</a><button id="mk" aria-expanded="false" aria-controls="nav">Menu</button></header><div id="sch" hidden></div><nav id="nav" aria-label="Hoofdmenu" inert></nav>
+<div id="rij"><nav id="sub" aria-label="Menu van deze afdeling"></nav><main id="main"><section class="kop"><h1>Leren fotograferen</h1><p>De camera wordt klaargezet.</p></section></main></div>
 <script>
 {
 // ---------- Tekenhulp. Alles in meters; y = 0 is de grond, omhoog is negatief ----------
@@ -4426,7 +4426,7 @@ const minis = () => $('#main').querySelectorAll('canvas[data-s]').forEach(k => m
 const NOOT = '<p class="noot">De foto’s zijn door de camera in deze app gemaakt, in de stijl van de fotografen. Hun echte werk vind je via de links.</p>';
 function start() {
   const n = ALLE.reduce((a, h) => a + klaarN_(h), 0), tot = ALLE.reduce((a, h) => a + h.opd.length, 0);
-  $('#main').innerHTML = `<div class="thuis"><section class="held"><h1>Kijken als een fotograaf</h1><p class="intro">Leer fotograferen als een beroemde fotograaf, in een bepaald genre of met de belangrijkste camera’s van de 20ste en 21ste eeuw. Ook kun je ouderwetse analoge technieken leren. Het is een doe-site.</p><p>Veel afbeeldingen zijn door AI ontworpen omdat echte foto’s auteursrechten hebben. Het voordeel van de AI-afbeeldingen is wel dat het perfecte oefenplaatjes zijn voor beginnende fotografen, voor elke camera!</p>${n ? `<p class="stil">${n} van de ${tot} opdrachten gelukt</p>` : ''}<figure><img src="${FENTON}" width="1400" height="881" alt="Man met baard op de bok van een houten wagen met het opschrift Photographic Van"><figcaption>De rijdende donkere kamer van Roger Fenton in de Krimoorlog, 1855. Op de bok zit zijn assistent Marcus Sparling. Later ingekleurd.</figcaption></figure></section><nav class="menu" aria-label="Kies een onderdeel">${menuH()}</nav></div>
+  $('#main').innerHTML = `<div class="thuis"><section class="held"><h1>Leren fotograferen</h1><p class="intro">Leer fotograferen als een beroemde fotograaf, in een bepaald genre of met de belangrijkste camera’s van de 20ste en 21ste eeuw. Ook kun je ouderwetse analoge technieken leren. Het is een doe-site.</p><p>Veel afbeeldingen zijn door AI ontworpen omdat echte foto’s auteursrechten hebben. Het voordeel van de AI-afbeeldingen is wel dat het perfecte oefenplaatjes zijn voor beginnende fotografen, voor elke camera!</p>${n ? `<p class="stil">${n} van de ${tot} opdrachten gelukt</p>` : ''}<figure><img src="${FENTON}" width="1400" height="881" alt="Man met baard op de bok van een houten wagen met het opschrift Photographic Van"><figcaption>De rijdende donkere kamer van Roger Fenton in de Krimoorlog, 1855. Op de bok zit zijn assistent Marcus Sparling. Later ingekleurd.</figcaption></figure></section><nav class="menu" aria-label="Kies een onderdeel">${menuH()}</nav></div>
   <section class="blok"><div class="blokkop"><h2>Meesters in genre</h2><a class="knop" href="#genres">Alle genres</a></div><ul class="raster drie">${GENRE.slice(0, 6).map(genreKaart).join('')}</ul></section>
   <section class="blok"><div class="blokkop"><h2>Meesters in techniek</h2><a class="knop" href="#techniek">Alle elf</a></div><ol class="raster vier">${HF.slice(0, 4).map(kaart).join('')}</ol></section>${NOOT}`; minis();
 }
@@ -4605,4 +4605,4 @@ const geenGL = () => $('#main').innerHTML = '<section class="kop"><h1>Deze brows
 
 }
 </script></body></html>
-<script>(()=>{const V='42f88da166';let t=0;const k=()=>{if(!location.hostname.endsWith('github.io')||Date.now()-t<60000)return;t=Date.now();fetch('versie.txt?'+t,{cache:'no-store'}).then(r=>r.ok?r.text():V).then(v=>{v=v.trim();if(v==V||!/^[0-9a-f]{10}$/.test(v)||sessionStorage.getItem('kf-v')==v)return;sessionStorage.setItem('kf-v',v);return fetch(location.pathname+location.search,{cache:'reload'}).then(()=>location.reload())}).catch(()=>{})};k();addEventListener('hashchange',k)})()</script>
+<script>(()=>{const V='017cb35087';let t=0;const k=()=>{if(!location.hostname.endsWith('github.io')||Date.now()-t<60000)return;t=Date.now();fetch('versie.txt?'+t,{cache:'no-store'}).then(r=>r.ok?r.text():V).then(v=>{v=v.trim();if(v==V||!/^[0-9a-f]{10}$/.test(v)||sessionStorage.getItem('kf-v')==v)return;sessionStorage.setItem('kf-v',v);return fetch(location.pathname+location.search,{cache:'reload'}).then(()=>location.reload())}).catch(()=>{})};k();addEventListener('hashchange',k)})()</script>
