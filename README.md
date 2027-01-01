@@ -12,18 +12,21 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Special effects: stroboscoop, eerste en laatste gordijn, meervoudige belichting, schilderen met licht, zoomen, HSS, high key, low key, halo, twee kleuren en silhouet, met de menupaden van Canon, Nikon, Fujifilm, OM SYSTEM en Sony
 - Zelf bedienen: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Zonebelichting bij grootbeeld: wijs met een spotmeter een plek aan, zet die op zone III en vergelijk met de gewone meting. Op elke foto kun je zones aantikken
-- Donkere kamer: platen en film ontwikkelen, afdrukken met de vergroter
-- Handleiding grootbeeld met een technische camera waarvan voor- en achterwand bewegen
+- Analoog, zo doe je dat: een handboek in vijf stappen (camera en film laden, vijftien films, ontwikkelen, afdrukken, scannen), zelf doen of uitbesteden, apart voor kleinbeeld, middenformaat en grootbeeld. Prijzen zijn gezien eind december 2026
+- Oefenen in de donkere kamer (onderdeel van *Analoog, zo doe je dat*): platen en film ontwikkelen, afdrukken met de vergroter
+- Handleiding grootbeeld (ook in die afdeling) met een technische camera waarvan voor- en achterwand bewegen
 
 Open de app: https://bibliotheekvangeschiedenis.github.io/leer-fotograferen/
 
-De app is één bestand (`index.html`) en werkt zonder installatie. Alleen de modellen van de studio staan apart, in `modellen/`. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
+De app is één bestand (`index.html`) en werkt zonder installatie. Alleen de modellen van de studio (`modellen/`) en de foto's van het analoge handboek (`analoog/`) staan apart. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
 
 De foto's in de app zijn nagebootst, in de stijl van de fotografen. Hun echte werk staat achter de links in elk hoofdstuk.
 
 ## Echte foto's
 
 De echte foto's bij *Analoog door de tijd* en *Digitaal door de tijd* worden rechtstreeks van Wikimedia Commons geladen. Bij elke foto staan maker, licentie en een link. De foto op de voorpagina is van Roger Fenton (1855), later ingekleurd.
+
+De foto's in `analoog/` komen ook van Wikimedia Commons en staan in de app zelf. Ze zijn verkleind en sommige zijn bijgesneden. Maker, licentie en link staan bij elke foto, en bij de films onder *Wie maakte deze foto's?* De licentie van elke foto blijft gelden, ook voor de verkleinde versie.
 
 ## Modellen in de studio
 
