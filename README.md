@@ -2,7 +2,7 @@
 
 Leerapp over fotografie met een nagebootste camera die echt reageert op diafragma, sluitertijd, ISO, lens, flits en filters.
 
-- Opdrachten: voor leerlingen die de cursus Leren fotograferen doen. Acht weken basis en per genre drie weken (portret, straat, landschap, documentaire) bij de weekboekjes, digitaal of analoog. Antwoorden typen in de browser en nakijken met een goed antwoord. De antwoorden blijven in de browser
+- Opdrachten: voor leerlingen die de cursus Leren fotograferen doen. Acht weken basis en per genre drie weken (portret, straat, landschap, documentaire, architectuur) bij de weekboekjes, digitaal of analoog. Antwoorden typen in de browser en nakijken met een goed antwoord. De antwoorden blijven in de browser
 - Meesters in techniek: elf fotografen, van Dorothea Lange tot Rineke Dijkstra, elk met één techniek
 - Meesters in genre: portret, landschap, straat, natuur, macro, documentaire, architectuur en mode, met vierentwintig hoofdstukken (minstens drie fotografen per genre) en per genre een overzicht
 - Analoge camera's: per tijdvak vijf kleinbeeld, drie middenformaat en apart de grootbeeldcamera's, de vijf beste aller tijden, retro analoog, en tien oude camera's die je zelf bedient
