@@ -32,6 +32,8 @@ De foto's in `analoog/` komen ook van Wikimedia Commons en staan in de app zelf.
 
 De foto's in `bewerken/` komen ook van Wikimedia Commons en zijn CC0. Ze zijn verkleind of bijgesneden. Makers: Angelina Litvin, Autumn Goodman, Brooke Cagle, Bruno Wolff, David Marcu, Jamie Street, Kaci Baum, Luca Bravo, Tyler McRobert. De mankementen (te donker, ruis, nevel enzovoort) maakt de app er zelf in.
 
+De portretten van de fotografen in `portretten/` komen ook van Wikimedia Commons: publiek domein of een vrije licentie. Ze zijn bijgesneden; maker, licentie en link staan onder elk portret. Van Vivian Maier, Sandra Bartocha, Levon Biss, Martin Munkácsi en Viviane Sassen is geen vrij portret gevonden.
+
 ## Modellen in de studio
 
 De zes modellen zijn bewerkte figuren uit de [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT-licentie (zie `modellen/LICENSE.txt`). Het zijn geen echte mensen.
