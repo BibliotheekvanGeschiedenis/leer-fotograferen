@@ -13,12 +13,13 @@ Leerapp over fotografie met een nagebootste camera die echt reageert op diafragm
 - Zelf bedienen: tien historische camera's, van daguerreotypie tot Hasselblad 500C, die je handeling voor handeling bedient
 - Zonebelichting bij grootbeeld: wijs met een spotmeter een plek aan, zet die op zone III en vergelijk met de gewone meting. Op elke foto kun je zones aantikken
 - Analoog, zo doe je dat: een handboek in vijf stappen (camera en film laden, vijftien films, ontwikkelen, afdrukken, scannen), zelf doen of uitbesteden, apart voor kleinbeeld, middenformaat en grootbeeld. Prijzen zijn gezien eind december 2026
+- Foto bewerken, zo doe je dat: 24 lessen in zes delen (licht, kleur, detail, vorm, stijl en de grenzen van een bestand), steeds met een foto, een bewerking en het effect ernaast. Met histogram en curves, een pagina *Herstel de foto* en een vrije bewerktafel voor een eigen foto. Alles wordt in de browser berekend, een eigen foto wordt niet verstuurd
 - Oefenen in de donkere kamer (onderdeel van *Analoog, zo doe je dat*): platen en film ontwikkelen, afdrukken met de vergroter
 - Handleiding grootbeeld (ook in die afdeling) met een technische camera waarvan voor- en achterwand bewegen
 
 Open de app: https://bibliotheekvangeschiedenis.github.io/leer-fotograferen/
 
-De app is één bestand (`index.html`) en werkt zonder installatie. Alleen de modellen van de studio (`modellen/`) en de foto's van het analoge handboek (`analoog/`) staan apart. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
+De app is één bestand (`index.html`) en werkt zonder installatie. Alleen de modellen van de studio (`modellen/`) en de foto's van het analoge handboek (`analoog/`) en van *Foto bewerken* (`bewerken/`) staan apart. Foto's en voortgang blijven in de browser van de leerling; er wordt niets verstuurd.
 
 De foto's in de app zijn nagebootst, in de stijl van de fotografen. Hun echte werk staat achter de links in elk hoofdstuk.
 
@@ -27,6 +28,8 @@ De foto's in de app zijn nagebootst, in de stijl van de fotografen. Hun echte we
 De echte foto's bij *Analoog door de tijd* en *Digitaal door de tijd* worden rechtstreeks van Wikimedia Commons geladen. Bij elke foto staan maker, licentie en een link. De foto op de voorpagina is van Roger Fenton (1855), later ingekleurd.
 
 De foto's in `analoog/` komen ook van Wikimedia Commons en staan in de app zelf. Ze zijn verkleind en sommige zijn bijgesneden. Maker, licentie en link staan bij elke foto, en bij de films onder *Wie maakte deze foto's?* De licentie van elke foto blijft gelden, ook voor de verkleinde versie.
+
+De foto's in `bewerken/` komen ook van Wikimedia Commons en zijn CC0. Ze zijn verkleind of bijgesneden. Makers: Angelina Litvin, Autumn Goodman, Brooke Cagle, Bruno Wolff, David Marcu, Jamie Street, Kaci Baum, Luca Bravo, Tyler McRobert. De mankementen (te donker, ruis, nevel enzovoort) maakt de app er zelf in.
 
 ## Modellen in de studio
 
