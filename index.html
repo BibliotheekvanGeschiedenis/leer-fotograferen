@@ -874,7 +874,7 @@ function laag(g, S, L, c, W, H, t, band, ax) {
   const F = fpx(c, W), z = L.z - (L.z > 500 ? 0 : c.mv), cx = W / 2 - ax * F, hy = H / 2 + kijk(c) * F, cY = hoog(c);
   g.setTransform(1, 0, 0, 1, 0, 0);
   if (L.ground) { const P = (x, q) => { const d = Math.max(.15, q - c.mv); return [cx + x / d * F, hy + cY / d * F]; }; g.save(); g.beginPath(); g.rect(0, P(0, band)[1], W, H * 4); g.clip(); L.draw(g, P, W, H, t); g.restore(); return; }
-  if (z < (S.min || .3)) return; const s = F / z; g.setTransform(s, 0, 0, s, cx, hy + cY * s); L.draw(g, t); g.setTransform(1, 0, 0, 1, 0, 0);
+  if (z < (S.min || .3)) return; const s = F / z; g.save(); g.setTransform(s, 0, 0, s, cx, hy + cY * s); L.draw(g, t); g.restore(); // save/restore: een laag mag geen tekenstand achterlaten, het canvas wordt hergebruikt
 }
 function lagen(S, c, W) { // grond in stroken, zodat scherptediepte ook over de straat loopt
   const o = []; for (const L of S.layers) if (!L.ground) o.push({ L, z: L.z }); else { const [a, b] = L.zs, k = W > 600 ? 8 : 5; for (let i = 0; i < k; i++) { const far = b * Math.pow(a / b, i / k), near = b * Math.pow(a / b, (i + 1) / k); if (far - c.mv > (S.min || .4)) o.push({ L, z: Math.sqrt(far * near), band: far }); } }
@@ -6224,4 +6224,4 @@ const geenGL = () => $('#main').innerHTML = '<section class="kop"><h1>Deze brows
 
 }
 </script></body></html>
-<script>(()=>{const V='f1c474e6d5';let t=0;const k=()=>{if(!location.hostname.endsWith('github.io')||Date.now()-t<60000)return;t=Date.now();fetch('versie.txt?'+t,{cache:'no-store'}).then(r=>r.ok?r.text():V).then(v=>{v=v.trim();if(v==V||!/^[0-9a-f]{10}$/.test(v)||sessionStorage.getItem('kf-v')==v)return;sessionStorage.setItem('kf-v',v);return fetch(location.pathname+location.search,{cache:'reload'}).then(()=>location.reload())}).catch(()=>{})};k();addEventListener('hashchange',k)})()</script>
+<script>(()=>{const V='99421e13a0';let t=0;const k=()=>{if(!location.hostname.endsWith('github.io')||Date.now()-t<60000)return;t=Date.now();fetch('versie.txt?'+t,{cache:'no-store'}).then(r=>r.ok?r.text():V).then(v=>{v=v.trim();if(v==V||!/^[0-9a-f]{10}$/.test(v)||sessionStorage.getItem('kf-v')==v)return;sessionStorage.setItem('kf-v',v);return fetch(location.pathname+location.search,{cache:'reload'}).then(()=>location.reload())}).catch(()=>{})};k();addEventListener('hashchange',k)})()</script>
